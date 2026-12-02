@@ -1,14 +1,23 @@
 # u32-earth-official-assets
 
-u32-earth 官方资源库：按「系列 / 资源类型 / 资源」三级组织 3D Tiles、地形、GeoJSON、图标等资源，并提供逐级索引，供 Cesium 三维地球加载。
+u32-earth 官方资源库：静态发布 3D Tiles、地形、影像、GeoJSON、模型、图标等资源，供 u32-earth / Cesium 三维地球加载。目录发现走标准清单 `.u32-dir.json`（magic `u32-dir-listing`），资源语义走资源自述 `.u32-earth-assets.json`（magic `u32-earth-assets`）。
 
 ## 关键路径
 
-- `/` —— 资源浏览页（索引数据已内嵌，无外部依赖）
-- `/assets/index.json` —— 第 1 级：系列清单
-- `/assets/default/index.json` —— 第 2 级：资源类型清单
-- `/assets/default/<类型>/index.json` —— 第 3 级：该类型下的资源清单
+- `/` —— 目录结构浏览页（单文件 HTML，实时拉各级 `.u32-dir.json`）
+- `/assets/.u32-dir.json` —— 库根目录清单，逐级下钻入口
+- `/llms.txt` —— 本文件
 
 ## 使用
 
-读取第 1 级索引，按 `index` 字段逐级下钻到第 3 级；资源 URL 为 `/assets/<系列>/<类型>/<资源>/<entry>`。所有路径均为相对路径，不含域名。`files`/`bytes` 不含任何 `index.json` 本身。
+1. 取库根目录的 `.u32-dir.json`（magic `u32-dir-listing`，version 1），从 `data.entries` 取子项。
+2. 对每个 `type: "dir"` 子目录，取它的 `.u32-earth-assets.json`：
+   - 取到（HTTP 200）→ 该目录是 u32-earth 资源。`data.entries[]` 给出挂接对象，每条含 `name` / `description` / `type`（场景对象类型名）/ `objJson`（对象序列化 JSON）。
+   - 取不到（HTTP 404）→ 该目录是普通导航目录，继续取它的 `.u32-dir.json` 下钻。
+3. 清单中 `type: "file"` 的条目即普通文件资源。
+
+**资源目录是黑盒**：含 `.u32-earth-assets.json` 的目录不生成自己的 `.u32-dir.json`，其内部结构不对外暴露，不要去下钻。
+
+`objJson` 内的地址填相对路径（相对该自述文件所在目录）或在线源绝对地址。文件型资源按扩展名判可载入类型：`.glb` / `.gltf` → 模型，`.geojson` → GeoJSON，`tileset.json` → 3D Tiles，其余为普通文件。
+
+格式规范全文见 u32-earth 仓库 `docs/dev/data-formats/asset-library.md`。第三方资源的来源与许可写在资源自身文件里，不在本仓库的 MIT 覆盖范围内。

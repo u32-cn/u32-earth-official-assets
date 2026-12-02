@@ -1,25 +1,27 @@
 # u32-earth-official-assets
 
-u32-earth 官方资源库：普通目录树组织 3D Tiles、地形、GeoJSON、图标等资源；目录发现走标准清单 `.u32-dir.json`（u32-dir-listing），资源语义走资源自述 `.u32-earth-assets.json`（u32-earth-assets），供 u32-earth 三维地球加载。
+u32-earth 官方资源库：普通目录树组织 3D Tiles、地形、影像、GeoJSON、模型、图标等资源；目录发现走标准清单 `.u32-dir.json`（u32-dir-listing），资源语义走资源自述 `.u32-earth-assets.json`（u32-earth-assets），供 u32-earth 三维地球加载。
 
 ## 快速使用
 
 ```text
 GET https://u32-earth-official-assets.u32.cn/assets/.u32-dir.json
 → 逐级取子目录的 .u32-dir.json 下钻
-→ 子目录有 .u32-earth-assets.json = u32-earth 资源（entries 给出挂接对象的类型与配置）
-→ 其余目录 = 普通导航目录；清单里的文件 = 普通文件资源
+→ 子目录内有 .u32-earth-assets.json = u32-earth 资源（entries 给出挂接对象的类型与配置）
+→ 无自述文件的目录 = 普通导航目录；清单里的 file 条目 = 普通文件资源
 ```
 
-格式规范全文：u32-earth `docs/dev/data-formats/asset-library.md`（方案转正后位置）。
+关键点：**资源目录是黑盒**——库内不给它生成 `.u32-dir.json`，其内部结构不对外暴露，读取端也不下钻。
+
+格式规范全文：u32-earth 仓库 `docs/dev/data-formats/asset-library.md`。
 
 浏览页 `docs/index.html` 渲染目录树（数据来自 `.u32-dir.json`，需经静态服务访问，`file://` 双击会被浏览器拦 fetch）。
 
 ## 特性
 
 - **无索引文件**：没有 index.json，目录即结构；清单与自述都是点开头约定文件，不与资源文件混
-- 覆盖 3D Tiles / 影像 / 地形 / GeoJSON / 图标 / 特效 / 视频，并记录不托管在本库的在线影像与地形源
-- 站点零 CDN、零构建、无后端；资源按原路径静态发布
+- 覆盖 3D Tiles / 影像 / 地形 / GeoJSON / 模型 / 图标 / 特效 / 视频，并记录不托管在本库的在线影像与地形源
+- 静态发布，无构建、无后端；资源按原路径发布
 
 ## 目录与文件规则
 
@@ -28,21 +30,21 @@ docs/assets/
 ├── .u32-dir.json                        # 静态目录清单（u32-ls gen-dir-listing 生成）
 └── default/                             # 普通导航目录
     ├── .u32-dir.json
-    ├── 3dtiles/
+    ├── 3dtiles/                         # 普通导航目录
     │   ├── .u32-dir.json
-    │   └── dayanta_3dtiles_20241202/    # 资源目录
-    │       ├── .u32-dir.json
+    │   └── dayanta_3dtiles_20241202/    # 资源目录（黑盒：无自身清单）
     │       ├── .u32-earth-assets.json   # 资源自述（本资源挂接的对象）
     │       └── tileset.json …
-    └── imageries/
+    └── imageries/                       # 普通导航目录
         ├── .u32-dir.json
         └── tianditu_geo/                # 配置型资源目录（无实体数据）
-            ├── .u32-dir.json
             └── .u32-earth-assets.json
 ```
 
-- `.u32-dir.json`：`u32-ls gen-dir-listing docs/assets --deep` 生成/更新（覆盖保留 created）；**新增资源后必须重新执行**
-- `.u32-earth-assets.json`：手工维护，单一事实源；**只针对地形 / 影像 / 3D Tiles**（glb、geojson 等普通文件资源不需要，靠扩展名判型）；改动不要求重新生成清单（清单只列文件名）
+- `.u32-dir.json`：`u32-ls gen-dir-listing docs/assets --deep --prune-if .u32-earth-assets.json` 生成/更新（覆盖时保留 `created`、刷新 `updated`）；**新增资源后必须重新执行**
+  - `--prune-if` = 边界文件机制：含 `.u32-earth-assets.json` 的目录**整体跳过**——不生成其清单、不递归其子目录、资源内部结构不对外暴露
+- `.u32-earth-assets.json`：手工维护，单一事实源；**只针对地形 / 影像 / 3D Tiles**（glb、geojson 等普通文件资源不需要，靠扩展名判型）
+  - 因资源目录是黑盒，父级清单只把它记为一条 `dir` 条目；改自述内容无需重新生成清单
 
 ## 资源自述要点（`.u32-earth-assets.json`）
 
@@ -65,7 +67,17 @@ docs/assets/
 
 - `/` —— 目录结构浏览页（单文件 HTML，fetch 各级 `.u32-dir.json`）
 - `/assets/.u32-dir.json` —— 根目录清单，逐级下钻入口
+- `/llms.txt` —— 给 AI 读的站点索引与资源库接入指引
 
 ## License
 
-MIT，详见 [LICENSE](LICENSE)。各资源的来源与许可信息见对应资源 `.u32-earth-assets.json` 的 meta/entry 字段。
+仓库自身的清单 / 自述 / 浏览页代码适用 MIT，详见 [LICENSE](LICENSE)。
+
+**第三方资源不适用本仓库的 MIT**，其来源与许可就写在资源自身文件里：
+
+| 资源 | 归属 / 许可位置 |
+|---|---|
+| 3dtiles | `tileset.json` 的 `asset.generatetool`（osgb2tiles5 / cesiumlab3 @ www.cesiumlab.com） |
+| terrains/taiwan | `layer.json` 的 `attribution`（http://www.cesiumlab.com） |
+| gltfs/running_jerry.glb | glb 内嵌 `asset.extras`（author / license CC-BY-4.0 / source sketchfab） |
+| geojson | 目录名带审图号（tianditu_GS_2024_0650）；同目录审图号说明文件当前为空文件 |
