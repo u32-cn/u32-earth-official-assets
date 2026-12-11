@@ -4,7 +4,7 @@
   "meta": {
     "author": "vtxf",
     "created": "2026-12-11T11:23:54Z",
-    "updated": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T12:07:40Z",
     "generator": "u32-ls gen-dir-listing@1.14.1",
     "title": "目录清单",
     "u32-origin": "static"
@@ -16,49 +16,55 @@
         "name": "Batched",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Classification",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Composite",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Hierarchy",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Instanced",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloud",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Tilesets",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Voxel",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
+      },
+      {
+        "name": ".u32-dir.json",
+        "type": "file",
+        "sizeBytes": 1562,
+        "mtime": "2026-12-11T11:54:19Z"
       }
     ]
   }

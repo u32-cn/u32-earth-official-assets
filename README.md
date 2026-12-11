@@ -69,10 +69,11 @@ docs/assets/
 | 3dtiles | 大雁塔、Revit 学校 2 个 3D Tiles 资源（CzmTileset，有自述文件指 tileset.json 入口） |
 | cesium-samples | Cesium 官方示例集 `SampleData`（142 文件 / 41.79MB）：GLTF 模型、3D Tiles 示例、TopoJSON/GeoJSON、CZML/KML/GPX 示例文档、粒子贴图。原样存放，按扩展名判型，无自述文件 |
 | geojson | 天地图 GS 审图号省市县 3 份 GeoJSON 文件（CzmGeoJson，按扩展名判型） |
-| gltfs | running_jerry.glb 模型文件 |
+| gltfs | running_jerry.glb 模型文件；`mltr/` 军事题材模型集合 12 个文件 / 10.40MB（歼-15、导弹、预警机、卫星、舰船、接收站、指挥所等，glb/gltf，按扩展名判型） |
 | imageries | 台湾影像瓦片（库内实体）+ 10 个在线/程序化影像源（CzmImagery 配置型） |
 | terrains | 台湾地形（库内实体）+ 平球/ion/ArcGIS/Google 4 个配置型（CzmTerrain） |
-| effects / icons / misc / videos | 普通文件资源（gif/png/jpg/mp4 等，靠 dir-listing 发现） |
+| misc | `world.jpg`、`czm-wind-jsons/` 风场数据（`wind.json` 全球 4.03MB、`wind-3ms-east.json` / `wind-3ms-east2.json` 台南小区域，CzmWind 的 `windDataUrl` 默认值） |
+| effects / icons / videos | 普通文件资源（gif/png/jpg/mp4 等，靠 dir-listing 发现） |
 
 ## 站点
 
@@ -91,5 +92,6 @@ docs/assets/
 | 3dtiles | `tileset.json` 的 `asset.generatetool`（osgb2tiles5 / cesiumlab3 @ www.cesiumlab.com） |
 | terrains/taiwan | `layer.json` 的 `attribution`（http://www.cesiumlab.com） |
 | gltfs/running_jerry.glb | glb 内嵌 `asset.extras`（author / license CC-BY-4.0 / source sketchfab） |
+| gltfs/mltr | 项目自制军事题材模型（歼-15、导弹、预警机、卫星、舰船、各站点等），文件内无第三方许可声明 |
 | cesium-samples/SampleData | 取自 CesiumGS/cesium 的 `Apps/SampleData`，上游以 Apache-2.0 发布（本库未随附 LICENSE，故此处登记）；其中 `models/Mars/*`（Curiosity / Ingenuity / Perseverance）来源为 NASA/JPL-Caltech |
 | geojson | 目录名带审图号（tianditu_GS_2024_0650）；同目录审图号说明文件当前为空文件 |

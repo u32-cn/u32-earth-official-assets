@@ -4,7 +4,7 @@
   "meta": {
     "author": "vtxf",
     "created": "2026-12-11T11:23:54Z",
-    "updated": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T12:07:40Z",
     "generator": "u32-ls gen-dir-listing@1.14.1",
     "title": "目录清单",
     "u32-origin": "static"
@@ -16,43 +16,49 @@
         "name": "PointCloudBatched",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudConstantColor",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudDraco",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudNormals",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudRGB",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudTimeDynamic",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudWithPerPointProperties",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
+      },
+      {
+        "name": ".u32-dir.json",
+        "type": "file",
+        "sizeBytes": 1502,
+        "mtime": "2026-12-11T11:54:19Z"
       }
     ]
   }

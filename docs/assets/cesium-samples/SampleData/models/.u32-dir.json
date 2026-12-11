@@ -4,7 +4,7 @@
   "meta": {
     "author": "vtxf",
     "created": "2026-12-11T11:23:54Z",
-    "updated": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T12:07:41Z",
     "generator": "u32-ls gen-dir-listing@1.14.1",
     "title": "目录清单",
     "u32-origin": "static"
@@ -16,97 +16,103 @@
         "name": "BoxInstanced",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "BoxUnlit",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "CesiumAir",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "CesiumBalloon",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "CesiumBalloonKTX2",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "CesiumDrone",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "CesiumMan",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "CesiumMilkTruck",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "DracoCompressed",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "GroundVehicle",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Mars",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "ParcLeadMine",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "Pawns",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "PointCloudWave",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "ShadowTester",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
       },
       {
         "name": "WoodTower",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-18T09:02:38Z"
+        "mtime": "2026-12-11T11:23:54Z"
+      },
+      {
+        "name": ".u32-dir.json",
+        "type": "file",
+        "sizeBytes": 2685,
+        "mtime": "2026-12-11T11:54:19Z"
       }
     ]
   }
