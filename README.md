@@ -59,7 +59,7 @@ docs/assets/
 | 3dtiles | 大雁塔、Revit 学校 2 个 3D Tiles 资源（CzmTileset，有自述文件指 tileset.json 入口） |
 | geojson | 天地图 GS 审图号省市县 3 份 GeoJSON 文件（CzmGeoJson，按扩展名判型） |
 | gltfs | running_jerry.glb 模型文件 |
-| imageries | 10 个在线/程序化影像源（CzmImagery 配置型） |
+| imageries | 台湾影像瓦片（库内实体）+ 10 个在线/程序化影像源（CzmImagery 配置型） |
 | terrains | 台湾地形（库内实体）+ 平球/ion/ArcGIS/Google 4 个配置型（CzmTerrain） |
 | effects / icons / misc / videos | 普通文件资源（gif/png/jpg/mp4 等，靠 dir-listing 发现） |
 
