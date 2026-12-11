@@ -1,0 +1,143 @@
+{
+  "magic": "u32-dir-listing",
+  "version": 1,
+  "meta": {
+    "author": "vtxf",
+    "created": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T11:23:54Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
+    "title": "目录清单",
+    "u32-origin": "static"
+  },
+  "data": {
+    "writable": false,
+    "entries": [
+      {
+        "name": "Cesium3DTiles",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "gpx",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "kml",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "models",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "cesium_stripes.png",
+        "type": "file",
+        "sizeBytes": 18714,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "circular_particle.png",
+        "type": "file",
+        "sizeBytes": 975,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "ClampToGround.czml",
+        "type": "file",
+        "sizeBytes": 1924,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "fire.png",
+        "type": "file",
+        "sizeBytes": 104016,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "Mars.czml",
+        "type": "file",
+        "sizeBytes": 321594,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "MarsPointsOfInterest.geojson",
+        "type": "file",
+        "sizeBytes": 19400,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "MultipartVehicle_part1.czml",
+        "type": "file",
+        "sizeBytes": 12471,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "MultipartVehicle_part2.czml",
+        "type": "file",
+        "sizeBytes": 10853,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "MultipartVehicle_part3.czml",
+        "type": "file",
+        "sizeBytes": 6719,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "ne_10m_us_states.topojson",
+        "type": "file",
+        "sizeBytes": 75138,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "population909500.json",
+        "type": "file",
+        "sizeBytes": 374373,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "simple.czml",
+        "type": "file",
+        "sizeBytes": 140806,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "simplestyles.geojson",
+        "type": "file",
+        "sizeBytes": 47559,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "smoke.png",
+        "type": "file",
+        "sizeBytes": 57979,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "snowflake_particle.png",
+        "type": "file",
+        "sizeBytes": 3270,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "tracking.czml",
+        "type": "file",
+        "sizeBytes": 299476,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "Vehicle.czml",
+        "type": "file",
+        "sizeBytes": 29643,
+        "mtime": "2026-11-18T09:02:38Z"
+      }
+    ]
+  }
+}

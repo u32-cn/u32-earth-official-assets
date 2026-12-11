@@ -6,3 +6,10 @@
 *.gif binary
 *.mp4 binary
 *.geojson text
+
+# 第三方示例数据（cesium-samples/SampleData）保持字节原样，不做换行规范化
+*.czml -text
+*.kml -text
+*.gpx -text
+*.topojson -text
+*.gltf -text

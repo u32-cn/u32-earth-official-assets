@@ -1,0 +1,113 @@
+{
+  "magic": "u32-dir-listing",
+  "version": 1,
+  "meta": {
+    "author": "vtxf",
+    "created": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T11:23:54Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
+    "title": "目录清单",
+    "u32-origin": "static"
+  },
+  "data": {
+    "writable": false,
+    "entries": [
+      {
+        "name": "BoxInstanced",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "BoxUnlit",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "CesiumAir",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "CesiumBalloon",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "CesiumBalloonKTX2",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "CesiumDrone",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "CesiumMan",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "CesiumMilkTruck",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "DracoCompressed",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "GroundVehicle",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "Mars",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "ParcLeadMine",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "Pawns",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "PointCloudWave",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "ShadowTester",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "WoodTower",
+        "type": "dir",
+        "sizeBytes": null,
+        "mtime": "2026-11-18T09:02:38Z"
+      }
+    ]
+  }
+}

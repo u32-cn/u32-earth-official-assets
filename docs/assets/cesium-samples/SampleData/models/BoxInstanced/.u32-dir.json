@@ -1,0 +1,41 @@
+{
+  "magic": "u32-dir-listing",
+  "version": 1,
+  "meta": {
+    "author": "vtxf",
+    "created": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T11:23:54Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
+    "title": "目录清单",
+    "u32-origin": "static"
+  },
+  "data": {
+    "writable": false,
+    "entries": [
+      {
+        "name": "BoxInstanced.gltf",
+        "type": "file",
+        "sizeBytes": 5867,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "geometry.bin",
+        "type": "file",
+        "sizeBytes": 648,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "instances.bin",
+        "type": "file",
+        "sizeBytes": 176,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "metadata.bin",
+        "type": "file",
+        "sizeBytes": 104,
+        "mtime": "2026-11-18T09:02:38Z"
+      }
+    ]
+  }
+}

@@ -2,6 +2,8 @@
 
 u32-earth 官方资源库：静态发布 3D Tiles、地形、影像、GeoJSON、模型、图标等资源，供 u32-earth / Cesium 三维地球加载。目录发现走标准清单 `.u32-dir.json`（magic `u32-dir-listing`），资源语义走资源自述 `.u32-earth-assets.json`（magic `u32-earth-assets`）。
 
+库根下两个并列目录：`default/`（默认资源集）、`cesium-samples/`（第三方示例集，Cesium 官方 `SampleData`，原样存放、无自述文件）。
+
 ## 关键路径
 
 - `/` —— 目录结构浏览页（单文件 HTML，实时拉各级 `.u32-dir.json`）

@@ -1,0 +1,47 @@
+{
+  "magic": "u32-dir-listing",
+  "version": 1,
+  "meta": {
+    "author": "vtxf",
+    "created": "2026-12-11T11:23:54Z",
+    "updated": "2026-12-11T11:23:54Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
+    "title": "目录清单",
+    "u32-origin": "static"
+  },
+  "data": {
+    "writable": false,
+    "entries": [
+      {
+        "name": "complexTrk.gpx",
+        "type": "file",
+        "sizeBytes": 12349,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "lamina.gpx",
+        "type": "file",
+        "sizeBytes": 1827741,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "route.gpx",
+        "type": "file",
+        "sizeBytes": 877,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "simple.gpx",
+        "type": "file",
+        "sizeBytes": 335,
+        "mtime": "2026-11-18T09:02:38Z"
+      },
+      {
+        "name": "wpt.gpx",
+        "type": "file",
+        "sizeBytes": 735,
+        "mtime": "2026-11-18T09:02:38Z"
+      }
+    ]
+  }
+}

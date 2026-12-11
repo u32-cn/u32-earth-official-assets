@@ -2,6 +2,11 @@
 
 u32-earth 官方资源库：普通目录树组织 3D Tiles、地形、影像、GeoJSON、模型、图标等资源；目录发现走标准清单 `.u32-dir.json`（u32-dir-listing），资源语义走资源自述 `.u32-earth-assets.json`（u32-earth-assets），供 u32-earth 三维地球加载。
 
+库根下有两个并列目录，语义不同：
+
+- `default/` —— **默认资源集**：地形、影像、3D Tiles（含自述的配置型资源）与通用图标/特效/模型/视频
+- `cesium-samples/` —— **第三方示例集**：Cesium 官方示例数据（`SampleData`，142 文件 / 41.79MB），整体原样存放、不做裁剪，只补各级清单
+
 ## 快速使用
 
 ```text
@@ -20,7 +25,7 @@ GET https://u32-earth-official-assets.u32.cn/assets/.u32-dir.json
 ## 特性
 
 - **无索引文件**：没有 index.json，目录即结构；清单与自述都是点开头约定文件，不与资源文件混
-- 覆盖 3D Tiles / 影像 / 地形 / GeoJSON / 模型 / 图标 / 特效 / 视频，并记录不托管在本库的在线影像与地形源
+- 覆盖 3D Tiles / 影像 / 地形 / GeoJSON / 模型 / 图标 / 特效 / 视频，以及 Cesium 官方示例集（`cesium-samples/`）；并记录不托管在本库的在线影像与地形源
 - 静态发布，无构建、无后端；资源按原路径发布
 
 ## 目录与文件规则
@@ -28,7 +33,12 @@ GET https://u32-earth-official-assets.u32.cn/assets/.u32-dir.json
 ```text
 docs/assets/
 ├── .u32-dir.json                        # 静态目录清单（u32-ls gen-dir-listing 生成）
-└── default/                             # 普通导航目录
+├── cesium-samples/                      # 第三方示例集（普通导航目录）
+│   ├── .u32-dir.json
+│   └── SampleData/                      # Cesium 官方示例数据，原样存放
+│       ├── .u32-dir.json
+│       └── models/ kml/ gpx/ Cesium3DTiles/ …
+└── default/                             # 默认资源集（普通导航目录）
     ├── .u32-dir.json
     ├── 3dtiles/                         # 普通导航目录
     │   ├── .u32-dir.json
@@ -57,6 +67,7 @@ docs/assets/
 | 目录 | 内容 |
 |---|---|
 | 3dtiles | 大雁塔、Revit 学校 2 个 3D Tiles 资源（CzmTileset，有自述文件指 tileset.json 入口） |
+| cesium-samples | Cesium 官方示例集 `SampleData`（142 文件 / 41.79MB）：GLTF 模型、3D Tiles 示例、TopoJSON/GeoJSON、CZML/KML/GPX 示例文档、粒子贴图。原样存放，按扩展名判型，无自述文件 |
 | geojson | 天地图 GS 审图号省市县 3 份 GeoJSON 文件（CzmGeoJson，按扩展名判型） |
 | gltfs | running_jerry.glb 模型文件 |
 | imageries | 台湾影像瓦片（库内实体）+ 10 个在线/程序化影像源（CzmImagery 配置型） |
@@ -80,4 +91,5 @@ docs/assets/
 | 3dtiles | `tileset.json` 的 `asset.generatetool`（osgb2tiles5 / cesiumlab3 @ www.cesiumlab.com） |
 | terrains/taiwan | `layer.json` 的 `attribution`（http://www.cesiumlab.com） |
 | gltfs/running_jerry.glb | glb 内嵌 `asset.extras`（author / license CC-BY-4.0 / source sketchfab） |
+| cesium-samples/SampleData | 取自 CesiumGS/cesium 的 `Apps/SampleData`，上游以 Apache-2.0 发布（本库未随附 LICENSE，故此处登记）；其中 `models/Mars/*`（Curiosity / Ingenuity / Perseverance）来源为 NASA/JPL-Caltech |
 | geojson | 目录名带审图号（tianditu_GS_2024_0650）；同目录审图号说明文件当前为空文件 |
