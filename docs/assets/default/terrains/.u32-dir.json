@@ -4,8 +4,8 @@
   "meta": {
     "author": "vtxf",
     "created": "2026-11-28T07:04:03Z",
-    "updated": "2026-11-28T09:51:30Z",
-    "generator": "u32-ls gen-dir-listing@1.11.1",
+    "updated": "2026-12-11T10:16:50Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
     "title": "目录清单",
     "u32-origin": "static"
   },
@@ -16,37 +16,37 @@
         "name": "arcgis_elevation",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "cesium_ion",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "google_terrain",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "none",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "taiwan",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:12Z"
       },
       {
         "name": ".u32-dir.json",
         "type": "file",
         "sizeBytes": 1160,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:11Z"
       }
     ]
   }

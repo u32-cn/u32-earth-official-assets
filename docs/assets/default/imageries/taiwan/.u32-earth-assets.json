@@ -1,0 +1,29 @@
+{
+  "magic": "u32-earth-assets",
+  "version": 1,
+  "meta": {
+    "author": "u32-earth",
+    "created": "2026-12-11T10:16:43Z",
+    "updated": "2026-12-11T10:16:43Z",
+    "title": "taiwan"
+  },
+  "data": {
+    "entries": [
+      {
+        "name": "taiwan",
+        "description": "台湾地区卫星影像瓦片",
+        "type": "CzmImagery",
+        "objJson": {
+          "show": true,
+          "source": {
+            "type": "UrlTemplateImageryProvider",
+            "url": "./{z}/{x}/{y}.png",
+            "maximumLevel": 16
+          },
+          "zIndex": 0,
+          "config": null
+        }
+      }
+    ]
+  }
+}

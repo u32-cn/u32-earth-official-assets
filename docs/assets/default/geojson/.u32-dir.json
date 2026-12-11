@@ -4,8 +4,8 @@
   "meta": {
     "author": "vtxf",
     "created": "2026-11-28T07:04:03Z",
-    "updated": "2026-11-28T09:51:30Z",
-    "generator": "u32-ls gen-dir-listing@1.11.1",
+    "updated": "2026-12-11T10:16:49Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
     "title": "目录清单",
     "u32-origin": "static"
   },
@@ -16,13 +16,13 @@
         "name": "tianditu_GS_2024_0650",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T09:51:16Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": ".u32-dir.json",
         "type": "file",
         "sizeBytes": 622,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:11Z"
       }
     ]
   }

@@ -4,8 +4,8 @@
   "meta": {
     "author": "vtxf",
     "created": "2026-11-28T07:04:03Z",
-    "updated": "2026-11-28T09:51:30Z",
-    "generator": "u32-ls gen-dir-listing@1.11.1",
+    "updated": "2026-12-11T10:16:49Z",
+    "generator": "u32-ls gen-dir-listing@1.14.1",
     "title": "目录清单",
     "u32-origin": "static"
   },
@@ -16,61 +16,61 @@
         "name": "3dtiles",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:10Z"
       },
       {
         "name": "effects",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "geojson",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "gltfs",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "icons",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "imageries",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-11T10:16:19Z"
       },
       {
         "name": "misc",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "terrains",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:11Z"
       },
       {
         "name": "videos",
         "type": "dir",
         "sizeBytes": null,
-        "mtime": "2026-11-28T07:04:03Z"
+        "mtime": "2026-12-06T14:22:12Z"
       },
       {
         "name": ".u32-dir.json",
         "type": "file",
         "sizeBytes": 1676,
-        "mtime": "2026-11-28T09:39:13Z"
+        "mtime": "2026-12-06T14:22:10Z"
       }
     ]
   }
